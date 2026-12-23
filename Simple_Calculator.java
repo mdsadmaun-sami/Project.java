@@ -2,8 +2,8 @@ void main()
 {
     double a,b;
     String op = IO.readln("Type any operator = ").trim();     // Read operator and remove whitespace
-    a = Double.parseDouble(IO.readln("First number = "));        // Read first number, (Double.parseDouble converts String to double)
-    b = Double.parseDouble(IO.readln("Second number = "));
+    a = Double.parseDouble(IO.readln("First number = ").trim());        // Read first number, (Double.parseDouble converts String to double)
+    b = Double.parseDouble(IO.readln("Second number = ").trim());
     switch(op)
     {
         case "+":
