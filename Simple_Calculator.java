@@ -16,10 +16,10 @@ public class day_1 {
         String op = scan.nextLine().trim();                        // Added trim() to remove leading/trailing whitespace
 
         System.out.print("First number = ");
-        double a = Double.parseDouble(scan.nextLine().trim());     // Added trim() to remove leading/trailing whitespace
+        double a = scan.nextDouble();
 
         System.out.print("Second number = ");
-        double b = Double.parseDouble(scan.nextLine().trim());     // Added trim() to remove leading/trailing whitespace
+        double b = scan.nextDouble();
 
         switch (op) {
             case "+":
