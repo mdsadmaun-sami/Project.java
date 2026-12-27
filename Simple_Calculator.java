@@ -1,11 +1,12 @@
-----------------------------------------------< for any JDK module >------------------------------------------------------------------------------------------------------------------
+// ----------------------------------------------< for any JDK module >------------------------------------------------------------------------------------------------------------------
 
+// Using switch Statement below :-
 
 import java.util.Scanner;
 
 public class day_1 {
     public static void main(String[] args) {
-        runCalculator();
+        runCalculator();                                           // Calling the method to run the calculator logic
     }
 
     static void runCalculator()                                    // Method to run the calculator logic
@@ -37,12 +38,45 @@ public class day_1 {
             default:
                 System.out.println("Invalid operator");
         }
-        scan.close();
     }
 }
 
 
-----------------------------------------------< Only for after JDK 25 modules >------------------------------------------------------------------------------------------------------------------
+
+// Using if-else Statement below :-
+
+import java.util.Scanner;
+
+public class day_5 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);                     // Using Scanner to read input from the user
+
+        System.out.print("Type any operator = ");
+        char op = sc.next().charAt(0);                           // Read the operator as a character
+
+        System.out.print("First number = ");
+        double a = sc.nextDouble();
+
+        System.out.print("Second number = ");
+        double b = sc.nextDouble();
+
+        if (op == '+') {
+                System.out.println("Addition = " + (a + b));
+            }
+        else if (op == '-') {
+                System.out.println("Subtraction = " + (a - b));
+            }
+        else if (op == '*') {
+                System.out.println("Multiplication = " + (a * b));
+            }
+        else if (op == '/') {
+                System.out.println("Division = " + (a / b));
+            }
+    }
+}
+
+
+//----------------------------------------------< Only for after JDK 25 modules >------------------------------------------------------------------------------------------------------------------
 
 
 void main()
